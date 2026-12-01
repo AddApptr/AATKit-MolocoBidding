@@ -20,8 +20,8 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
-        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
+        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -40,13 +40,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATMolocoBiddingDSPAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATMolocoBiddingDSPAdapter.zip",
-            checksum: "7b3d0daf588d9b4494e1bacb589e98fcaa8e9509defdd0d986dfd218dfd27b0e"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATMolocoBiddingDSPAdapter.zip",
+            checksum: "de66cad72e04b714164ed8de3287c2b21bcc58c81508a19c8ed45a25e5f1c90a"
         ),
         .binaryTarget(
             name: "AATMolocoSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MolocoSDK.zip",
-            checksum: "215b825ee2a042277954a537be0336ae85e44fee05621dc312f0f8a1a0ec77a0"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MolocoSDK.zip",
+            checksum: "3ad393c2823435b01e8e77034f995fe500827b90fc40b749f7e3079f66403ace"
         ),
     ]
 )
